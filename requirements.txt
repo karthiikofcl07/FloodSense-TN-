@@ -1,0 +1,42 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core app
+fastapi
+uvicorn[standard]
+pymongo
+dnspython
+python-multipart
+bcrypt
+PyJWT
+streamlit
+numpy
+pandas
+requests
+python-dotenv
+pydantic
+
+# Geospatial
+geopandas
+shapely
+rasterio
+pydeck
+
+# Imaging / plotting
+opencv-python-headless
+pillow
+matplotlib
+plotly
+
+# Model inference (CPU-only torch via the extra index above)
+torch
+albumentations
+segmentation-models-pytorch
+
+# RAG stack
+qdrant-client
+sentence-transformers
+pypdf
+
+# LLM APIs
+groq
+google-genai
